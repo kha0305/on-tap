@@ -1,4 +1,4 @@
-/* ============ ON-TAP APP: logic dung chung cho 5 mon ============
+/* ============ ON-TAP APP: logic dung chung cho 6 mon ============
    Du lieu mon hien tai nam trong window.SUBJECT (nap tu data/<mon>.js
    truoc khi script nay chay). Mon duoc chon qua hash: app/#his362 */
 "use strict";
@@ -8,14 +8,15 @@ const CHAP_NAMES = S.CHAP_NAMES, LETTERS = S.LETTERS, NAV_TITLES = S.NAV_TITLES;
 const ROMAN = S.roman || null;
 const TL_RAW = S.TL_RAW || null;
 const STORE_KEY = S.storeKey;
-const MONS = ["his362", "pos361", "pos351", "cs434", "cs420"];
-const MON_NAMES = {his362: "HIS362", pos361: "POS361", pos351: "POS351", cs434: "CS434", cs420: "CS420"};
+const MONS = ["his362", "pos361", "pos351", "cs434", "cs420", "is385"];
+const MON_NAMES = {his362: "HIS362", pos361: "POS361", pos351: "POS351", cs434: "CS434", cs420: "CS420", is385: "IS385"};
 const MON_FULL = {
   his362: "Lịch sử Đảng Cộng sản Việt Nam",
   pos361: "Tư tưởng Hồ Chí Minh",
   pos351: "Chủ nghĩa xã hội khoa học",
   cs434: "Công cụ & Phương pháp Thiết kế - Quản lý (Phần mềm)",
-  cs420: "Hệ Phân tán"
+  cs420: "Hệ Phân tán",
+  is385: "Thương mại điện tử"
 };
 
 /* ---- Header: tieu de / mo ta / accent / nav chuyen mon ---- */

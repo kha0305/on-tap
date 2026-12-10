@@ -1,0 +1,68 @@
+{
+ "his362": {
+  "id": "his362",
+  "code": "HIS362",
+  "title": "Ôn tập Lịch sử Đảng Cộng sản Việt Nam",
+  "accent": "#b91c1c",
+  "counts": {
+   "quiz": 45,
+   "flash": 30,
+   "essay": 5
+  }
+ },
+ "pos361": {
+  "id": "pos361",
+  "code": "POS361",
+  "title": "Ôn tập Tư tưởng Hồ Chí Minh – POS361",
+  "accent": "#c2410c",
+  "counts": {
+   "quiz": 90,
+   "flash": 40,
+   "essay": 5
+  }
+ },
+ "pos351": {
+  "id": "pos351",
+  "code": "POS351",
+  "title": "Ôn tập Chủ nghĩa xã hội khoa học – POS351",
+  "accent": "#15803d",
+  "counts": {
+   "quiz": 105,
+   "flash": 30,
+   "essay": 5
+  }
+ },
+ "cs434": {
+  "id": "cs434",
+  "code": "CS434",
+  "title": "Ôn tập Công cụ & Phương pháp Thiết kế - Quản lý (Phần mềm) – CS434",
+  "accent": "#7c3aed",
+  "counts": {
+   "quiz": 74,
+   "flash": 12,
+   "essay": 0
+  }
+ },
+ "cs420": {
+  "id": "cs420",
+  "code": "CS420",
+  "title": "Ôn tập Hệ Phân tán – CS420",
+  "accent": "#1d4ed8",
+  "counts": {
+   "quiz": 100,
+   "flash": 0,
+   "essay": 9
+  }
+ },
+ "is385": {
+  "id": "is385",
+  "code": "IS385",
+  "title": "Ôn tập Thương mại điện tử – IS385",
+  "accent": "#0d9488",
+  "counts": {
+   "quiz": 38,
+   "flash": 0,
+   "essay": 0
+  }
+ }
+}
